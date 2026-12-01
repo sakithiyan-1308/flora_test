@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b4332"/>
+      <stop offset="100%" stop-color="#081c15"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74c69d"/>
+      <stop offset="100%" stop-color="#40916c"/>
+    </linearGradient>
+  </defs>
+  <!-- Background with smooth rounded edges -->
+  <rect width="512" height="512" rx="115" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="215" fill="none" stroke="#2d6a4f" stroke-width="8" stroke-dasharray="12 12" opacity="0.6"/>
+  <!-- Leaf geometry -->
+  <path d="M 256,76 C 350,140 400,240 370,350 C 340,430 256,436 256,436 C 256,436 172,430 142,350 C 112,240 162,140 256,76 Z" fill="url(#leafGrad)" />
+  <!-- Central Vein -->
+  <path d="M 256,95 L 256,420" stroke="#d8f3dc" stroke-width="12" stroke-linecap="round"/>
+  <!-- Side Veins -->
+  <path d="M 256,170 Q 300,190 330,180" stroke="#d8f3dc" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M 256,170 Q 212,190 182,180" stroke="#d8f3dc" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M 256,250 Q 315,275 345,260" stroke="#d8f3dc" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M 256,250 Q 197,275 167,260" stroke="#d8f3dc" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M 256,330 Q 305,350 325,340" stroke="#d8f3dc" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M 256,330 Q 207,350 187,340" stroke="#d8f3dc" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <!-- Diagnostic Focus / Lens Reticle -->
+  <circle cx="256" cy="256" r="54" fill="none" stroke="#ffffff" stroke-width="10" stroke-opacity="0.9"/>
+  <line x1="256" y1="186" x2="256" y2="202" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <line x1="256" y1="310" x2="256" y2="326" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <line x1="186" y1="256" x2="202" y2="256" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <line x1="310" y1="256" x2="326" y2="256" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</svg>

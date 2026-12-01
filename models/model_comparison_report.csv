@@ -1,0 +1,4 @@
+Model,Val_Accuracy (%),Test_Accuracy (%),Meets_95%_Target,Original_Keras_Size (MB),Quantized_TFLite_Size (MB),Size_Reduction (%)
+MobileNetV2,98.16,98.05,YES,21.46,2.46,88.5
+MobileNetV3Large,98.53,98.73,YES,24.74,3.2,87.1
+NASNetMobile,89.84,90.46,NO,20.75,4.89,76.4

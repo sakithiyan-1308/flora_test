@@ -1,0 +1,602 @@
+[
+  {
+    "filename": "01_Apple___Black_rot_1.png",
+    "ground_truth_class": 1,
+    "ground_truth_label": "Apple___Black_rot",
+    "v3_prediction_idx": 3,
+    "v3_confidence": "78.88%",
+    "v3_match": false,
+    "v2_prediction_idx": 1,
+    "v2_confidence": "80.07%",
+    "v2_match": true,
+    "plant_name": "Apple",
+    "botanical_name": "Malus domestica",
+    "agricultural_metric": "Fruit-bearing tree",
+    "disease_status": "healthy",
+    "is_healthy": true,
+    "symptoms": "Vibrant foliage, regular chlorophyll distribution, normal leaf architecture.",
+    "field_recommendation": "Maintain seasonal balanced NPK fertilization, drip irrigation, and regular pest scouting.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "15.10%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Black rot",
+        "prob": "3.30%"
+      }
+    ]
+  },
+  {
+    "filename": "08_Corn___Common_rust_1.png",
+    "ground_truth_class": 8,
+    "ground_truth_label": "Corn___Common_rust",
+    "v3_prediction_idx": 8,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 8,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Corn",
+    "botanical_name": "Plantae spp.",
+    "agricultural_metric": "Agricultural Crop",
+    "disease_status": "Common rust",
+    "is_healthy": false,
+    "symptoms": "Oval to elongated reddish-brown pustules scattered on both leaf surfaces.",
+    "field_recommendation": "Scout canopy during cool/moist weather; use rust-resistant cultivars; timely fungicide application.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Cercospora leaf spot Gray leaf spot",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Northern Leaf Blight",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "09_Corn___healthy_1.png",
+    "ground_truth_class": 9,
+    "ground_truth_label": "Corn___healthy",
+    "v3_prediction_idx": 9,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 9,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Corn",
+    "botanical_name": "Plantae spp.",
+    "agricultural_metric": "Agricultural Crop",
+    "disease_status": "healthy",
+    "is_healthy": true,
+    "symptoms": "Broad, intact, dark green blades with healthy parallel venation and vigorous growth.",
+    "field_recommendation": "Ensure optimal nitrogen sidedressing and maintain weed-free crop rows.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Cercospora leaf spot Gray leaf spot",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "15_Orange___Haunglongbing_(Citrus_greening)_1.png",
+    "ground_truth_class": 15,
+    "ground_truth_label": "Orange___Haunglongbing_(Citrus_greening)",
+    "v3_prediction_idx": 15,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 15,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Orange",
+    "botanical_name": "Citrus X sinensis",
+    "agricultural_metric": "Fruit-bearing tree",
+    "disease_status": "Haunglongbing (Citrus greening)",
+    "is_healthy": false,
+    "symptoms": "Asymmetrical blotchy mottle on leaves, yellowing shoots, small bitter misshapen fruit.",
+    "field_recommendation": "Strict vector (Asian citrus psyllid) control, nutritional foliar sprays, quarantine infected trees.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "15_Orange___Haunglongbing_(Citrus_greening)_2.png",
+    "ground_truth_class": 15,
+    "ground_truth_label": "Orange___Haunglongbing_(Citrus_greening)",
+    "v3_prediction_idx": 15,
+    "v3_confidence": "99.95%",
+    "v3_match": true,
+    "v2_prediction_idx": 15,
+    "v2_confidence": "99.98%",
+    "v2_match": true,
+    "plant_name": "Orange",
+    "botanical_name": "Citrus X sinensis",
+    "agricultural_metric": "Fruit-bearing tree",
+    "disease_status": "Haunglongbing (Citrus greening)",
+    "is_healthy": false,
+    "symptoms": "Asymmetrical blotchy mottle on leaves, yellowing shoots, small bitter misshapen fruit.",
+    "field_recommendation": "Strict vector (Asian citrus psyllid) control, nutritional foliar sprays, quarantine infected trees.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Leaf Mold",
+        "prob": "0.04%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Spider mites Two-spotted spider mite",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "16_Peach___Bacterial_spot_1.png",
+    "ground_truth_class": 16,
+    "ground_truth_label": "Peach___Bacterial_spot",
+    "v3_prediction_idx": 16,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 16,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Peach",
+    "botanical_name": "Prunus persica",
+    "agricultural_metric": "Fruit-bearing tree",
+    "disease_status": "Bacterial spot",
+    "is_healthy": false,
+    "symptoms": "Angular water-soaked leaf spots that turn purple-black and drop out (shot-hole effect).",
+    "field_recommendation": "Avoid high pressure overhead irrigation; apply copper bactericides during shuck split.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Haunglongbing (Citrus greening)",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "16_Peach___Bacterial_spot_2.png",
+    "ground_truth_class": 16,
+    "ground_truth_label": "Peach___Bacterial_spot",
+    "v3_prediction_idx": 16,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 16,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Peach",
+    "botanical_name": "Prunus persica",
+    "agricultural_metric": "Fruit-bearing tree",
+    "disease_status": "Bacterial spot",
+    "is_healthy": false,
+    "symptoms": "Angular water-soaked leaf spots that turn purple-black and drop out (shot-hole effect).",
+    "field_recommendation": "Avoid high pressure overhead irrigation; apply copper bactericides during shuck split.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "19_Pepper,_bell___healthy_1.png",
+    "ground_truth_class": 19,
+    "ground_truth_label": "Pepper,_bell___healthy",
+    "v3_prediction_idx": 19,
+    "v3_confidence": "98.55%",
+    "v3_match": true,
+    "v2_prediction_idx": 19,
+    "v2_confidence": "99.98%",
+    "v2_match": true,
+    "plant_name": "Pepper, bell",
+    "botanical_name": "Capsicum annuum",
+    "agricultural_metric": "Vegetable crop",
+    "disease_status": "healthy",
+    "is_healthy": true,
+    "symptoms": "Glossy green ovate leaves, firm stems, clear interveinal lamina.",
+    "field_recommendation": "Maintain consistent drip irrigation and calcium supplementation to prevent blossom end rot.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Bacterial spot",
+        "prob": "1.30%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Haunglongbing (Citrus greening)",
+        "prob": "0.13%"
+      }
+    ]
+  },
+  {
+    "filename": "20_Potato___Early_blight_1.png",
+    "ground_truth_class": 20,
+    "ground_truth_label": "Potato___Early_blight",
+    "v3_prediction_idx": 20,
+    "v3_confidence": "99.96%",
+    "v3_match": true,
+    "v2_prediction_idx": 20,
+    "v2_confidence": "99.95%",
+    "v2_match": true,
+    "plant_name": "Potato",
+    "botanical_name": "Solanum tuberosum",
+    "agricultural_metric": "Tuber / Root crop",
+    "disease_status": "Early blight",
+    "is_healthy": false,
+    "symptoms": "Brown circular spots with characteristic concentric rings (target-board pattern).",
+    "field_recommendation": "Maintain vine vigor; ensure adequate potassium levels; spray chlorothalonil or azoxystrobin.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Late blight",
+        "prob": "0.03%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "22_Potato___Late_blight_1.png",
+    "ground_truth_class": 22,
+    "ground_truth_label": "Potato___Late_blight",
+    "v3_prediction_idx": 22,
+    "v3_confidence": "99.99%",
+    "v3_match": true,
+    "v2_prediction_idx": 22,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Potato",
+    "botanical_name": "Solanum tuberosum",
+    "agricultural_metric": "Tuber / Root crop",
+    "disease_status": "Late blight",
+    "is_healthy": false,
+    "symptoms": "Water-soaked dark lesions that rapidly expand; white moldy ring on leaf underside in moist air.",
+    "field_recommendation": "Urgent intervention: remove infected foliage immediately; apply systemic fungicides (metalaxyl).",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.01%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Early blight",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "25_Squash___Powdery_mildew_1.png",
+    "ground_truth_class": 25,
+    "ground_truth_label": "Squash___Powdery_mildew",
+    "v3_prediction_idx": 25,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 25,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Squash",
+    "botanical_name": "Cucurbita",
+    "agricultural_metric": "Creeping vine crop",
+    "disease_status": "Powdery mildew",
+    "is_healthy": false,
+    "symptoms": "Talcum-powder-like white fungal colonies on upper and lower surfaces of leaves and stems.",
+    "field_recommendation": "Apply potassium bicarbonate or sulfur sprays; plant resistant varieties; maximize sunlight.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Common rust",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "28_Tomato___Bacterial_spot_1.png",
+    "ground_truth_class": 28,
+    "ground_truth_label": "Tomato___Bacterial_spot",
+    "v3_prediction_idx": 28,
+    "v3_confidence": "99.87%",
+    "v3_match": true,
+    "v2_prediction_idx": 28,
+    "v2_confidence": "99.95%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Bacterial spot",
+    "is_healthy": false,
+    "symptoms": "Small, dark, greasy spots on leaves; surrounding tissue yellows; severe defoliation.",
+    "field_recommendation": "Avoid sprinkler irrigation; clean stakes and trellis wire; spray copper hydroxide + mancozeb.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.10%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Target Spot",
+        "prob": "0.02%"
+      }
+    ]
+  },
+  {
+    "filename": "29_Tomato___Early_blight_1.png",
+    "ground_truth_class": 29,
+    "ground_truth_label": "Tomato___Early_blight",
+    "v3_prediction_idx": 29,
+    "v3_confidence": "80.56%",
+    "v3_match": true,
+    "v2_prediction_idx": 29,
+    "v2_confidence": "99.97%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Early blight",
+    "is_healthy": false,
+    "symptoms": "Lower leaves show brown-black spots with concentric rings surrounded by yellow chlorotic halo.",
+    "field_recommendation": "Prune lower bottom 12 inches of foliage; mulch bed floor; apply bio-fungicide or copper.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Spider mites Two-spotted spider mite",
+        "prob": "7.14%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Target Spot",
+        "prob": "6.22%"
+      }
+    ]
+  },
+  {
+    "filename": "29_Tomato___Early_blight_2.png",
+    "ground_truth_class": 29,
+    "ground_truth_label": "Tomato___Early_blight",
+    "v3_prediction_idx": 29,
+    "v3_confidence": "96.16%",
+    "v3_match": true,
+    "v2_prediction_idx": 29,
+    "v2_confidence": "99.67%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Early blight",
+    "is_healthy": false,
+    "symptoms": "Lower leaves show brown-black spots with concentric rings surrounded by yellow chlorotic halo.",
+    "field_recommendation": "Prune lower bottom 12 inches of foliage; mulch bed floor; apply bio-fungicide or copper.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Septoria leaf spot",
+        "prob": "2.46%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Bacterial spot",
+        "prob": "0.60%"
+      }
+    ]
+  },
+  {
+    "filename": "30_Tomato___healthy_1.png",
+    "ground_truth_class": 30,
+    "ground_truth_label": "Tomato___healthy",
+    "v3_prediction_idx": 30,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 30,
+    "v2_confidence": "100.00%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "healthy",
+    "is_healthy": true,
+    "symptoms": "Deep green compound foliage, robust stems, no spotting or discoloration.",
+    "field_recommendation": "Maintain staking, suckering as appropriate, and consistent soil moisture.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "33_Tomato___Septoria_leaf_spot_1.png",
+    "ground_truth_class": 33,
+    "ground_truth_label": "Tomato___Septoria_leaf_spot",
+    "v3_prediction_idx": 33,
+    "v3_confidence": "99.93%",
+    "v3_match": true,
+    "v2_prediction_idx": 33,
+    "v2_confidence": "99.96%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Septoria leaf spot",
+    "is_healthy": false,
+    "symptoms": "Numerous circular spots with dark brown margins and gray-white centers with tiny pycnidia.",
+    "field_recommendation": "Water at soil level with drip tape; rotate nightshades on 3-year cycles; treat with copper.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Leaf blight (Isariopsis Leaf Spot)",
+        "prob": "0.07%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Early blight",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "34_Tomato___Spider_mites Two-spotted_spider_mite_1.png",
+    "ground_truth_class": 34,
+    "ground_truth_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "v3_prediction_idx": 34,
+    "v3_confidence": "99.85%",
+    "v3_match": true,
+    "v2_prediction_idx": 34,
+    "v2_confidence": "99.94%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Spider mites Two-spotted spider mite",
+    "is_healthy": false,
+    "symptoms": "Fine yellow stippling on leaves, subtle silken webbing on leaf undersides and shoot tips.",
+    "field_recommendation": "Introduce predatory mites (Phytoseiulus persimilis); spray insecticidal soap or neem extract.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Target Spot",
+        "prob": "0.13%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.01%"
+      }
+    ]
+  },
+  {
+    "filename": "35_Tomato___Target_Spot_1.png",
+    "ground_truth_class": 35,
+    "ground_truth_label": "Tomato___Target_Spot",
+    "v3_prediction_idx": 35,
+    "v3_confidence": "99.95%",
+    "v3_match": true,
+    "v2_prediction_idx": 35,
+    "v2_confidence": "99.98%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Target Spot",
+    "is_healthy": false,
+    "symptoms": "Brown circular lesions with light brown centers and faint concentric rings.",
+    "field_recommendation": "Improve row spacing; avoid over-fertilizing with nitrogen; apply preventative fungicide.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.02%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Bacterial spot",
+        "prob": "0.02%"
+      }
+    ]
+  },
+  {
+    "filename": "36_Tomato___Tomato_mosaic_virus_1.png",
+    "ground_truth_class": 36,
+    "ground_truth_label": "Tomato___Tomato_mosaic_virus",
+    "v3_prediction_idx": 36,
+    "v3_confidence": "99.79%",
+    "v3_match": true,
+    "v2_prediction_idx": 36,
+    "v2_confidence": "99.08%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Tomato mosaic virus",
+    "is_healthy": false,
+    "symptoms": "Mottled light and dark green mosaic patterns on leaves, fern-leaf distortion.",
+    "field_recommendation": "Disinfect pruning tools with 20% nonfat milk solution; wash hands; use resistant seed stock.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.19%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Target Spot",
+        "prob": "0.01%"
+      }
+    ]
+  },
+  {
+    "filename": "37_Tomato___Tomato_Yellow_Leaf_Curl_Virus_1.png",
+    "ground_truth_class": 37,
+    "ground_truth_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "v3_prediction_idx": 37,
+    "v3_confidence": "100.00%",
+    "v3_match": true,
+    "v2_prediction_idx": 37,
+    "v2_confidence": "99.91%",
+    "v2_match": true,
+    "plant_name": "Tomato",
+    "botanical_name": "Solanum lycopersicum",
+    "agricultural_metric": "Vine / Vegetable crop",
+    "disease_status": "Tomato Yellow Leaf Curl Virus",
+    "is_healthy": false,
+    "symptoms": "Severe upward leaf cupping, reduced leaf size, interveinal yellowing, stunted bush-like growth.",
+    "field_recommendation": "Control whitefly vectors using yellow sticky traps and insect mesh; rogue infected plants.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Spider mites Two-spotted spider mite",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Bacterial spot",
+        "prob": "0.00%"
+      }
+    ]
+  }
+]

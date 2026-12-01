@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="description" content="Simple, minimalist, privacy-first Progressive Web App for on-device plant species classification and crop disease detection. 100% offline-capable with zero server cost.">
+  
+  <!-- Apple iOS Mobile Web App Capabilities -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FloraScan">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon and PWA Web Manifest -->
+  <link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64x64.png">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="manifest" href="manifest.json">
+
+  <title>FloraScan - On-Device Plant & Crop Disease Diagnostics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top App Navigation & Privacy Header -->
+  <header class="app-header">
+    <div class="header-content">
+      <div class="brand-wrapper">
+        <img src="icons/icon-192x192.png" alt="FloraScan Logo" class="brand-icon">
+        <div class="brand-titles">
+          <h1>
+            FloraScan
+            <span class="pwa-badge">PWA</span>
+          </h1>
+          <p>On-Device Agricultural Foliar Diagnostics</p>
+        </div>
+      </div>
+
+      <div class="header-badges">
+        <div class="privacy-pill" title="No images or data leave this device">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>100% Private</span>
+        </div>
+
+        <div class="status-pill" id="online-status-pill">
+          <span class="status-indicator" id="online-indicator"></span>
+          <span id="online-status-text">Online &amp; Cached</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Application Body -->
+  <main class="app-container">
+
+    <!-- Privacy & Energy Efficiency Assurance Banner -->
+    <div class="privacy-banner">
+      <svg class="privacy-banner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+      </svg>
+      <div class="privacy-banner-text">
+        <h4>Zero Remote Storage &amp; Battery Efficient Architecture</h4>
+        <p>All foliar image resizing (224&times;224), tensor normalization, and model inference run strictly inside your browser via WebAssembly. Images never leave your device. Analysis only triggers on capture tap (no continuous battery-draining video streaming).</p>
+      </div>
+    </div>
+
+    <!-- Model Architecture & Configuration -->
+    <section class="config-card">
+      <div class="config-header">
+        <span class="config-title">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+          On-Device Model Runtime
+        </span>
+        <button class="setup-guide-toggle" id="open-setup-modal-btn">Setup Guide &amp; Colab Info</button>
+      </div>
+
+      <div class="model-selection-row">
+        <div class="custom-select-wrapper">
+          <select id="model-select" class="model-select" aria-label="Select Quantized Model">
+            <option value="MobileNetV3Large_quantized.tflite" selected>MobileNetV3-Large (98.73% Test Acc - 3.20 MB)</option>
+            <option value="MobileNetV2_quantized.tflite">MobileNetV2 (98.05% Test Acc - 2.46 MB Ultra-Light)</option>
+            <option value="NASNetMobile_quantized.tflite">NASNet-Mobile (90.46% Test Acc - 4.89 MB)</option>
+          </select>
+          <span class="select-arrow">&#9662;</span>
+        </div>
+
+        <div id="model-status-chip" class="model-status-chip loading">
+          <span class="status-indicator"></span>
+          <span>Loading Engine...</span>
+        </div>
+      </div>
+
+      <div style="margin-top: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+        <span style="font-size: 0.74rem; color: var(--text-dim);">Directory: <code>/models/</code> (38 PlantVillage foliar classes)</span>
+        <button id="load-custom-model-btn" style="background: none; border: 1px dashed var(--border-subtle); color: var(--color-primary-bright); padding: 3px 10px; border-radius: var(--radius-sm); font-size: 0.74rem; cursor: pointer;">
+          + Load Custom .tflite File
+        </button>
+      </div>
+    </section>
+
+    <!-- Model Benchmark Comparison Accordion Section -->
+    <section class="benchmark-section" id="benchmark-section">
+      <div class="benchmark-header" id="benchmark-toggle-btn">
+        <span class="benchmark-title">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+          </svg>
+          Colab Benchmark &amp; Model Comparison Metrics
+        </span>
+        <span style="font-size: 0.76rem; color: var(--color-primary-bright); cursor: pointer;" id="benchmark-toggle-label">&#9662; View Benchmark Table &amp; Chart</span>
+      </div>
+
+      <div class="benchmark-content" id="benchmark-content" style="display: none; margin-top: 14px;">
+        <div class="benchmark-table-wrapper">
+          <table class="benchmark-table">
+            <thead>
+              <tr>
+                <th>Model Architecture</th>
+                <th>Val Acc (%)</th>
+                <th>Test Acc (%)</th>
+                <th>Meets 95% Target</th>
+                <th>Original Keras</th>
+                <th>Quantized TFLite</th>
+                <th>Size Reduction</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="active-model-row" id="row-mobilenetv3">
+                <td><strong>MobileNetV3Large</strong> <span style="font-size:0.7rem; color:var(--color-primary-bright);">(Top Performer)</span></td>
+                <td>98.53%</td>
+                <td><strong>98.73%</strong></td>
+                <td><span class="benchmark-badge-yes">YES</span></td>
+                <td>24.74 MB</td>
+                <td><strong>3.20 MB</strong></td>
+                <td><strong>87.1%</strong></td>
+              </tr>
+              <tr id="row-mobilenetv2">
+                <td><strong>MobileNetV2</strong> <span style="font-size:0.7rem; color:var(--text-muted);">(Ultra-Light)</span></td>
+                <td>98.16%</td>
+                <td><strong>98.05%</strong></td>
+                <td><span class="benchmark-badge-yes">YES</span></td>
+                <td>21.46 MB</td>
+                <td><strong>2.46 MB</strong></td>
+                <td><strong>88.5%</strong></td>
+              </tr>
+              <tr id="row-nasnet">
+                <td><strong>NASNetMobile</strong></td>
+                <td>89.84%</td>
+                <td>90.46%</td>
+                <td><span class="benchmark-badge-no">NO (&lt;95%)</span></td>
+                <td>20.75 MB</td>
+                <td>4.89 MB</td>
+                <td>76.4%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="benchmark-chart-container">
+          <p style="font-size: 0.74rem; color: var(--text-dim); margin-bottom: 8px;">Colab Training Accuracy vs. Size Comparison:</p>
+          <img src="models/comparison_chart.png" alt="Model Comparison Chart" class="benchmark-chart-img" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Input Action Controls -->
+    <section class="input-section">
+      <!-- Hidden File Inputs -->
+      <input type="file" id="camera-input" accept="image/*" capture="environment" class="visually-hidden" aria-hidden="true">
+      <input type="file" id="file-input" accept="image/*" multiple class="visually-hidden" aria-hidden="true">
+      <input type="file" id="custom-model-input" accept=".tflite" class="visually-hidden" aria-hidden="true">
+
+      <div class="action-buttons-grid">
+        <!-- Capture Photo Button -->
+        <button class="action-btn primary" id="capture-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          <span class="btn-title">Capture Photo</span>
+          <span class="btn-subtitle">Device Camera Snapshot</span>
+        </button>
+
+        <!-- Upload Images Button (Supports Multiple) -->
+        <button class="action-btn" id="upload-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span class="btn-title">Upload Images</span>
+          <span class="btn-subtitle">Multiple Local File Selection</span>
+        </button>
+      </div>
+
+      <!-- Drag & Drop Zone for Desktop/Field Tablets -->
+      <div class="dropzone" id="dropzone">
+        <p>or drag and drop foliar specimen image(s) here</p>
+      </div>
+
+      <!-- Quick Test Samples Bar -->
+      <div class="quick-samples-bar">
+        <span class="quick-samples-title">Flora Test Suite:</span>
+        <button class="sample-chip-btn" id="run-all-flora-btn" style="background: var(--color-primary-dark); color: #fff; font-weight: 700; border-color: var(--color-primary-bright);">
+          ⚡ Run Set 1 (20 Flora Images)
+        </button>
+        <button class="sample-chip-btn" id="run-all-set2-btn" style="background: #2d6a4f; color: #fff; font-weight: 700; border-color: var(--color-primary-bright);">
+          ⚡ Run Set 2 (23 New Images)
+        </button>
+        <button class="sample-chip-btn" id="run-all-plantdoc-btn" style="background: #1b4332; color: #d8f3dc; font-weight: 700; border-color: #52b788;">
+          🌾 Run PlantDoc (30 In-The-Wild Images)
+        </button>
+        <button class="sample-chip-btn" id="sample-btn-tomato">
+          🌿 Tomato (Healthy)
+        </button>
+        <button class="sample-chip-btn" id="sample-btn-corn">
+          🌽 Corn (Common Rust)
+        </button>
+        <button class="sample-chip-btn" id="sample-btn-potato">
+          🥔 Potato (Early Blight)
+        </button>
+      </div>
+    </section>
+
+    <!-- Batch Processing Progress Bar -->
+    <div class="processing-bar-wrapper" id="processing-bar-wrapper">
+      <div class="processing-header">
+        <span id="processing-status-text">Analyzing image locally...</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-bar"></div>
+      </div>
+    </div>
+
+    <!-- Diagnostic Results Section -->
+    <section class="results-section">
+      <div class="results-header-row">
+        <div class="results-title-group">
+          <h2>
+            Diagnostic Results
+            <span class="results-count-badge" id="results-count-badge">0</span>
+          </h2>
+        </div>
+
+        <!-- Local Export Toolbar (Zero Server) -->
+        <div class="export-toolbar">
+          <button class="export-btn" id="export-json-btn" disabled title="Download formatted JSON report locally">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            Export JSON
+          </button>
+
+          <button class="export-btn" id="export-pdf-btn" disabled title="Generate and download local PDF diagnostic sheet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9V2h12v7"></path>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Export PDF
+          </button>
+
+          <button class="export-btn danger" id="clear-all-btn" disabled title="Clear all specimen results">
+            Clear
+          </button>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state" id="empty-state">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+        </svg>
+        <h3>No foliar specimens analyzed yet</h3>
+        <p>Tap <strong>Capture Photo</strong> to take a photo of a leaf or tap <strong>Upload Images</strong> to select one or more foliar photos from your device.</p>
+      </div>
+
+      <!-- Diagnostic Results Cards Container -->
+      <div class="cards-grid" id="cards-container"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer Information -->
+  <footer class="app-footer">
+    <div class="footer-features">
+      <span class="footer-feature-item">&#10003; 100% On-Device WebAssembly</span>
+      <span class="footer-feature-item">&#10003; Zero Server Storage</span>
+      <span class="footer-feature-item">&#10003; Fully Offline Capable PWA</span>
+      <span class="footer-feature-item">&#10003; PlantVillage 38-Class Taxonomy</span>
+    </div>
+    <p>FloraScan Diagnostic Progressive Web App &bull; Designed for agricultural field scouts, students, and agronomists.</p>
+  </footer>
+
+  <!-- Setup & Colab Archive Information Modal -->
+  <div class="modal-overlay" id="setup-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3>Model Setup &amp; Colab Integration</h3>
+        <button class="modal-close-btn" id="close-setup-modal-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Available Quantized Models in <code>/models/</code>:</strong></p>
+        <ul>
+          <li><strong>MobileNetV3Large_quantized.tflite</strong>: 98.73% Test Accuracy, 3.20 MB (Top Performer)</li>
+          <li><strong>MobileNetV2_quantized.tflite</strong>: 98.05% Test Accuracy, 2.46 MB (Ultra-Light, 88.5% size reduction)</li>
+          <li><strong>NASNetMobile_quantized.tflite</strong>: 90.46% Test Accuracy, 4.89 MB</li>
+        </ul>
+        <p><strong>Running Locally:</strong></p>
+        <p>Because browsers enforce security restrictions on WebAssembly and Service Workers over <code>file://</code> URLs, always run through a local static HTTP server:</p>
+        <pre style="background: var(--bg-card); padding: 8px 12px; border-radius: 6px; overflow-x: auto; margin-bottom: 12px;"><code>python -m http.server 8000</code></pre>
+        <p>Then navigate to <code>http://localhost:8000</code> in Chrome, Edge, or Safari.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TensorFlow.js and TFLite Web Runtime via CDN (Cached by Service Worker) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.17.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-tflite@0.0.1-alpha.8/dist/tf-tflite.min.js"></script>
+
+  <!-- jsPDF for Client-Side Zero-Server PDF Report Generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

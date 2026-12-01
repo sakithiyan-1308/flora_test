@@ -1,0 +1,422 @@
+{
+  "version": "1.0.0",
+  "num_classes": 38,
+  "input_shape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "models_available": [
+    {
+      "id": "MobileNetV3Large_quantized.tflite",
+      "name": "MobileNetV3-Large",
+      "test_accuracy": "98.73%",
+      "size_mb": "3.20 MB",
+      "status": "Top Performer"
+    },
+    {
+      "id": "MobileNetV2_quantized.tflite",
+      "name": "MobileNetV2",
+      "test_accuracy": "98.05%",
+      "size_mb": "2.46 MB",
+      "status": "Ultra-Light"
+    },
+    {
+      "id": "MobileNetV2_field_quantized.tflite",
+      "name": "MobileNetV2-Field",
+      "test_accuracy": "PlantDoc Outdoor Fine-Tuned",
+      "size_mb": "2.46 MB",
+      "status": "Outdoor Field Robust"
+    },
+    {
+      "id": "NASNetMobile_quantized.tflite",
+      "name": "NASNet-Mobile",
+      "test_accuracy": "90.46%",
+      "size_mb": "4.89 MB",
+      "status": "High Precision"
+    }
+  ],
+  "metadata": {
+    "0": {
+      "raw_label": "Apple___Apple_scab",
+      "plant_name": "Apple",
+      "botanical_name": "Malus domestica",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "Apple scab",
+      "is_healthy": false,
+      "symptoms": "Olive-green to black velvety lesions on leaves, premature defoliation.",
+      "field_recommendation": "Apply protective bio-fungicide, prune dense canopies, eliminate fallen leaf litter."
+    },
+    "1": {
+      "raw_label": "Apple___Black_rot",
+      "plant_name": "Apple",
+      "botanical_name": "Malus domestica",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "Black rot",
+      "is_healthy": false,
+      "symptoms": "Frog-eye circular leaf spots with purple margins and dark brown centers.",
+      "field_recommendation": "Prune dead wood and cankers; remove mummified fruit; apply copper-based spray."
+    },
+    "2": {
+      "raw_label": "Apple___Cedar_apple_rust",
+      "plant_name": "Apple",
+      "botanical_name": "Malus domestica",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "Cedar apple rust",
+      "is_healthy": false,
+      "symptoms": "Bright yellow-orange rust spots with black pycnidia on upper leaf surfaces.",
+      "field_recommendation": "Disrupt alternate host (juniper/cedar) within 1 km; apply rust preventative fungicide."
+    },
+    "3": {
+      "raw_label": "Apple___healthy",
+      "plant_name": "Apple",
+      "botanical_name": "Malus domestica",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Vibrant foliage, regular chlorophyll distribution, normal leaf architecture.",
+      "field_recommendation": "Maintain seasonal balanced NPK fertilization, drip irrigation, and regular pest scouting."
+    },
+    "4": {
+      "raw_label": "Blueberry___healthy",
+      "plant_name": "Blueberry",
+      "botanical_name": "Vaccinium corymbosum",
+      "agricultural_metric": "Fruit-bearing shrub",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Glossy green leaves, healthy internodes, no necrotic lesions.",
+      "field_recommendation": "Preserve acidic soil pH (4.5\u20135.2), maintain organic pine needle mulch, monitor moisture."
+    },
+    "5": {
+      "raw_label": "Cherry___healthy",
+      "plant_name": "Cherry",
+      "botanical_name": "Plantae spp.",
+      "agricultural_metric": "Agricultural Crop",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Uniform deep green leaves, robust petiole attachment, clean leaf surface.",
+      "field_recommendation": "Continue standard dormant spray schedule and regulated deficit irrigation."
+    },
+    "6": {
+      "raw_label": "Cherry___Powdery_mildew",
+      "plant_name": "Cherry",
+      "botanical_name": "Plantae spp.",
+      "agricultural_metric": "Agricultural Crop",
+      "disease_status": "Powdery mildew",
+      "is_healthy": false,
+      "symptoms": "White powdery fungal mycelium covering young leaves causing curling and distortion.",
+      "field_recommendation": "Improve orchard air circulation via pruning; apply wettable sulfur or horticultural oils."
+    },
+    "7": {
+      "raw_label": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+      "plant_name": "Corn",
+      "botanical_name": "Plantae spp.",
+      "agricultural_metric": "Agricultural Crop",
+      "disease_status": "Cercospora leaf spot Gray leaf spot",
+      "is_healthy": false,
+      "symptoms": "Rectangular, brown to gray lesions delimited by leaf veins; blighting in high humidity.",
+      "field_recommendation": "Implement crop rotation with non-host species; select resistant hybrids; apply triazoles/strobilurins."
+    },
+    "8": {
+      "raw_label": "Corn___Common_rust",
+      "plant_name": "Corn",
+      "botanical_name": "Plantae spp.",
+      "agricultural_metric": "Agricultural Crop",
+      "disease_status": "Common rust",
+      "is_healthy": false,
+      "symptoms": "Oval to elongated reddish-brown pustules scattered on both leaf surfaces.",
+      "field_recommendation": "Scout canopy during cool/moist weather; use rust-resistant cultivars; timely fungicide application."
+    },
+    "9": {
+      "raw_label": "Corn___healthy",
+      "plant_name": "Corn",
+      "botanical_name": "Plantae spp.",
+      "agricultural_metric": "Agricultural Crop",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Broad, intact, dark green blades with healthy parallel venation and vigorous growth.",
+      "field_recommendation": "Ensure optimal nitrogen sidedressing and maintain weed-free crop rows."
+    },
+    "10": {
+      "raw_label": "Corn___Northern_Leaf_Blight",
+      "plant_name": "Corn",
+      "botanical_name": "Plantae spp.",
+      "agricultural_metric": "Agricultural Crop",
+      "disease_status": "Northern Leaf Blight",
+      "is_healthy": false,
+      "symptoms": "Long, elliptical, grayish-green to tan cigar-shaped lesions on mid and upper leaves.",
+      "field_recommendation": "Rotate with soybeans; manage stubble residue; apply targeted foliar fungicides at tasseling."
+    },
+    "11": {
+      "raw_label": "Grape___Black_rot",
+      "plant_name": "Grape",
+      "botanical_name": "Vitis vinifera",
+      "agricultural_metric": "Woody vine / Climber",
+      "disease_status": "Black rot",
+      "is_healthy": false,
+      "symptoms": "Small reddish-brown circular leaf spots with tiny black pycnidia; shriveled black berries.",
+      "field_recommendation": "Remove mummified berries from vineyard trellis; apply protectant fungicides post-bloom."
+    },
+    "12": {
+      "raw_label": "Grape___Esca_(Black_Measles)",
+      "plant_name": "Grape",
+      "botanical_name": "Vitis vinifera",
+      "agricultural_metric": "Woody vine / Climber",
+      "disease_status": "Esca (Black Measles)",
+      "is_healthy": false,
+      "symptoms": "Interveinal chlorosis and necrosis (tiger-stripe leaf pattern); dark specks on berries.",
+      "field_recommendation": "Protect pruning wounds with wound sealant; avoid severe vine water stress."
+    },
+    "13": {
+      "raw_label": "Grape___healthy",
+      "plant_name": "Grape",
+      "botanical_name": "Vitis vinifera",
+      "agricultural_metric": "Woody vine / Climber",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Expansive palmate leaves, clear veins, rich emerald green surface.",
+      "field_recommendation": "Maintain shoot thinning, cluster zone leaf removal, and balanced fertigation."
+    },
+    "14": {
+      "raw_label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+      "plant_name": "Grape",
+      "botanical_name": "Vitis vinifera",
+      "agricultural_metric": "Woody vine / Climber",
+      "disease_status": "Leaf blight (Isariopsis Leaf Spot)",
+      "is_healthy": false,
+      "symptoms": "Irregular dark brown patches on mature leaves leading to premature leaf drop.",
+      "field_recommendation": "Ensure open canopy ventilation through shoot positioning and apply copper sprays."
+    },
+    "15": {
+      "raw_label": "Orange___Haunglongbing_(Citrus_greening)",
+      "plant_name": "Orange",
+      "botanical_name": "Citrus X sinensis",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "Haunglongbing (Citrus greening)",
+      "is_healthy": false,
+      "symptoms": "Asymmetrical blotchy mottle on leaves, yellowing shoots, small bitter misshapen fruit.",
+      "field_recommendation": "Strict vector (Asian citrus psyllid) control, nutritional foliar sprays, quarantine infected trees."
+    },
+    "16": {
+      "raw_label": "Peach___Bacterial_spot",
+      "plant_name": "Peach",
+      "botanical_name": "Prunus persica",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "Bacterial spot",
+      "is_healthy": false,
+      "symptoms": "Angular water-soaked leaf spots that turn purple-black and drop out (shot-hole effect).",
+      "field_recommendation": "Avoid high pressure overhead irrigation; apply copper bactericides during shuck split."
+    },
+    "17": {
+      "raw_label": "Peach___healthy",
+      "plant_name": "Peach",
+      "botanical_name": "Prunus persica",
+      "agricultural_metric": "Fruit-bearing tree",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Lanceolate healthy leaves, smooth margins, vigorous terminal shoot development.",
+      "field_recommendation": "Maintain open center pruning and dormant insect/disease wash."
+    },
+    "18": {
+      "raw_label": "Pepper,_bell___Bacterial_spot",
+      "plant_name": "Pepper, bell",
+      "botanical_name": "Capsicum annuum",
+      "agricultural_metric": "Vegetable crop",
+      "disease_status": "Bacterial spot",
+      "is_healthy": false,
+      "symptoms": "Small, water-soaked, circular or irregular dark brown lesions with yellow halo.",
+      "field_recommendation": "Use certified pathogen-free seeds, avoid working wet foliage, spray copper-mancozeb."
+    },
+    "19": {
+      "raw_label": "Pepper,_bell___healthy",
+      "plant_name": "Pepper, bell",
+      "botanical_name": "Capsicum annuum",
+      "agricultural_metric": "Vegetable crop",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Glossy green ovate leaves, firm stems, clear interveinal lamina.",
+      "field_recommendation": "Maintain consistent drip irrigation and calcium supplementation to prevent blossom end rot."
+    },
+    "20": {
+      "raw_label": "Potato___Early_blight",
+      "plant_name": "Potato",
+      "botanical_name": "Solanum tuberosum",
+      "agricultural_metric": "Tuber / Root crop",
+      "disease_status": "Early blight",
+      "is_healthy": false,
+      "symptoms": "Brown circular spots with characteristic concentric rings (target-board pattern).",
+      "field_recommendation": "Maintain vine vigor; ensure adequate potassium levels; spray chlorothalonil or azoxystrobin."
+    },
+    "21": {
+      "raw_label": "Potato___healthy",
+      "plant_name": "Potato",
+      "botanical_name": "Solanum tuberosum",
+      "agricultural_metric": "Tuber / Root crop",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Lush compound leaves, vibrant green color, strong haulm structure.",
+      "field_recommendation": "Monitor hill coverage, hill soil around tubers, maintain uniform irrigation."
+    },
+    "22": {
+      "raw_label": "Potato___Late_blight",
+      "plant_name": "Potato",
+      "botanical_name": "Solanum tuberosum",
+      "agricultural_metric": "Tuber / Root crop",
+      "disease_status": "Late blight",
+      "is_healthy": false,
+      "symptoms": "Water-soaked dark lesions that rapidly expand; white moldy ring on leaf underside in moist air.",
+      "field_recommendation": "Urgent intervention: remove infected foliage immediately; apply systemic fungicides (metalaxyl)."
+    },
+    "23": {
+      "raw_label": "Raspberry___healthy",
+      "plant_name": "Raspberry",
+      "botanical_name": "Rubus idaeus",
+      "agricultural_metric": "Fruit-bearing bramble",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Serrate trifoliate leaves, healthy canes, no anthracnose or rust pustules.",
+      "field_recommendation": "Trellis canes for airflow, prune spent floricanes after harvest."
+    },
+    "24": {
+      "raw_label": "Soybean___healthy",
+      "plant_name": "Soybean",
+      "botanical_name": "Glycine max",
+      "agricultural_metric": "Legume crop",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Uniform trifoliolate foliage, healthy nodulation, no rust or mosaic symptoms.",
+      "field_recommendation": "Monitor pod set and scout for soybean aphids and stink bugs."
+    },
+    "25": {
+      "raw_label": "Squash___Powdery_mildew",
+      "plant_name": "Squash",
+      "botanical_name": "Cucurbita",
+      "agricultural_metric": "Creeping vine crop",
+      "disease_status": "Powdery mildew",
+      "is_healthy": false,
+      "symptoms": "Talcum-powder-like white fungal colonies on upper and lower surfaces of leaves and stems.",
+      "field_recommendation": "Apply potassium bicarbonate or sulfur sprays; plant resistant varieties; maximize sunlight."
+    },
+    "26": {
+      "raw_label": "Strawberry___healthy",
+      "plant_name": "Strawberry",
+      "botanical_name": "Fragaria X ananassa",
+      "agricultural_metric": "Low-growing herb / Fruit",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Tri-lobed deep green leaves, healthy runner development, clear petioles.",
+      "field_recommendation": "Maintain clean straw mulch beneath foliage to keep berries and leaves off bare wet soil."
+    },
+    "27": {
+      "raw_label": "Strawberry___Leaf_scorch",
+      "plant_name": "Strawberry",
+      "botanical_name": "Fragaria X ananassa",
+      "agricultural_metric": "Low-growing herb / Fruit",
+      "disease_status": "Leaf scorch",
+      "is_healthy": false,
+      "symptoms": "Numerous purplish blotches on leaves that enlarge and turn dark brown; leaves appear scorched.",
+      "field_recommendation": "Renovate strawberry beds; eliminate old infected foliage; apply captan or myclobutanil."
+    },
+    "28": {
+      "raw_label": "Tomato___Bacterial_spot",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Bacterial spot",
+      "is_healthy": false,
+      "symptoms": "Small, dark, greasy spots on leaves; surrounding tissue yellows; severe defoliation.",
+      "field_recommendation": "Avoid sprinkler irrigation; clean stakes and trellis wire; spray copper hydroxide + mancozeb."
+    },
+    "29": {
+      "raw_label": "Tomato___Early_blight",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Early blight",
+      "is_healthy": false,
+      "symptoms": "Lower leaves show brown-black spots with concentric rings surrounded by yellow chlorotic halo.",
+      "field_recommendation": "Prune lower bottom 12 inches of foliage; mulch bed floor; apply bio-fungicide or copper."
+    },
+    "30": {
+      "raw_label": "Tomato___healthy",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "healthy",
+      "is_healthy": true,
+      "symptoms": "Deep green compound foliage, robust stems, no spotting or discoloration.",
+      "field_recommendation": "Maintain staking, suckering as appropriate, and consistent soil moisture."
+    },
+    "31": {
+      "raw_label": "Tomato___Late_blight",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Late blight",
+      "is_healthy": false,
+      "symptoms": "Large water-soaked greenish-brown lesions; white fluffy spore growth under high humidity.",
+      "field_recommendation": "Remove and destroy blighted plants promptly; protect nearby plants with mandipropamid."
+    },
+    "32": {
+      "raw_label": "Tomato___Leaf_Mold",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Leaf Mold",
+      "is_healthy": false,
+      "symptoms": "Pale yellow spots on upper leaf surfaces matching olive-brown velvety mold on undersides.",
+      "field_recommendation": "Ventilate greenhouse/tunnel to lower relative humidity below 85%; space plants widely."
+    },
+    "33": {
+      "raw_label": "Tomato___Septoria_leaf_spot",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Septoria leaf spot",
+      "is_healthy": false,
+      "symptoms": "Numerous circular spots with dark brown margins and gray-white centers with tiny pycnidia.",
+      "field_recommendation": "Water at soil level with drip tape; rotate nightshades on 3-year cycles; treat with copper."
+    },
+    "34": {
+      "raw_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Spider mites Two-spotted spider mite",
+      "is_healthy": false,
+      "symptoms": "Fine yellow stippling on leaves, subtle silken webbing on leaf undersides and shoot tips.",
+      "field_recommendation": "Introduce predatory mites (Phytoseiulus persimilis); spray insecticidal soap or neem extract."
+    },
+    "35": {
+      "raw_label": "Tomato___Target_Spot",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Target Spot",
+      "is_healthy": false,
+      "symptoms": "Brown circular lesions with light brown centers and faint concentric rings.",
+      "field_recommendation": "Improve row spacing; avoid over-fertilizing with nitrogen; apply preventative fungicide."
+    },
+    "36": {
+      "raw_label": "Tomato___Tomato_mosaic_virus",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Tomato mosaic virus",
+      "is_healthy": false,
+      "symptoms": "Mottled light and dark green mosaic patterns on leaves, fern-leaf distortion.",
+      "field_recommendation": "Disinfect pruning tools with 20% nonfat milk solution; wash hands; use resistant seed stock."
+    },
+    "37": {
+      "raw_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "plant_name": "Tomato",
+      "botanical_name": "Solanum lycopersicum",
+      "agricultural_metric": "Vine / Vegetable crop",
+      "disease_status": "Tomato Yellow Leaf Curl Virus",
+      "is_healthy": false,
+      "symptoms": "Severe upward leaf cupping, reduced leaf size, interveinal yellowing, stunted bush-like growth.",
+      "field_recommendation": "Control whitefly vectors using yellow sticky traps and insect mesh; rogue infected plants."
+    }
+  }
+}

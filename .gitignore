@@ -1,0 +1,15 @@
+# Large datasets & training artifacts
+PlantDoc-Dataset/
+*.keras
+*.h5
+*.weights.h5
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp

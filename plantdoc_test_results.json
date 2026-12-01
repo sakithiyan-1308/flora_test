@@ -1,0 +1,1082 @@
+[
+  {
+    "filename": "plantdoc_Apple_Scab_Leaf_1.png",
+    "true_idx": 0,
+    "true_label": "Apple___Apple_scab",
+    "true_plant": "Apple",
+    "true_botanical": "Malus domestica",
+    "true_status": "Apple scab",
+    "v3_prediction_idx": 0,
+    "v3_predicted_label": "Apple___Apple_scab",
+    "v3_predicted_plant": "Apple",
+    "v3_predicted_botanical": "Malus domestica",
+    "v3_predicted_status": "Apple scab",
+    "v3_conf": "34.84%",
+    "v3_match": true,
+    "v2_prediction_idx": 18,
+    "v2_predicted_status": "Bacterial spot",
+    "v2_conf": "50.55%",
+    "v2_match": false,
+    "nas_prediction_idx": 8,
+    "nas_conf": "26.39%",
+    "nas_match": false,
+    "symptoms": "Olive-green to black velvety lesions on leaves, premature defoliation.",
+    "field_recommendation": "Apply protective bio-fungicide, prune dense canopies, eliminate fallen leaf litter.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Cedar apple rust",
+        "prob": "18.20%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Early blight",
+        "prob": "15.89%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Apple_Scab_Leaf_2.png",
+    "true_idx": 0,
+    "true_label": "Apple___Apple_scab",
+    "true_plant": "Apple",
+    "true_botanical": "Malus domestica",
+    "true_status": "Apple scab",
+    "v3_prediction_idx": 27,
+    "v3_predicted_label": "Strawberry___Leaf_scorch",
+    "v3_predicted_plant": "Strawberry",
+    "v3_predicted_botanical": "Fragaria X ananassa",
+    "v3_predicted_status": "Leaf scorch",
+    "v3_conf": "98.03%",
+    "v3_match": false,
+    "v2_prediction_idx": 27,
+    "v2_predicted_status": "Leaf scorch",
+    "v2_conf": "99.87%",
+    "v2_match": false,
+    "nas_prediction_idx": 6,
+    "nas_conf": "42.78%",
+    "nas_match": false,
+    "symptoms": "Numerous purplish blotches on leaves that enlarge and turn dark brown; leaves appear scorched.",
+    "field_recommendation": "Renovate strawberry beds; eliminate old infected foliage; apply captan or myclobutanil.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Esca (Black Measles)",
+        "prob": "0.72%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Early blight",
+        "prob": "0.52%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Apple_leaf_1.png",
+    "true_idx": 3,
+    "true_label": "Apple___healthy",
+    "true_plant": "Apple",
+    "true_botanical": "Malus domestica",
+    "true_status": "healthy",
+    "v3_prediction_idx": 31,
+    "v3_predicted_label": "Tomato___Late_blight",
+    "v3_predicted_plant": "Tomato",
+    "v3_predicted_botanical": "Solanum lycopersicum",
+    "v3_predicted_status": "Late blight",
+    "v3_conf": "80.75%",
+    "v3_match": false,
+    "v2_prediction_idx": 31,
+    "v2_predicted_status": "Late blight",
+    "v2_conf": "43.93%",
+    "v2_match": false,
+    "nas_prediction_idx": 29,
+    "nas_conf": "91.03%",
+    "nas_match": false,
+    "symptoms": "Large water-soaked greenish-brown lesions; white fluffy spore growth under high humidity.",
+    "field_recommendation": "Remove and destroy blighted plants promptly; protect nearby plants with mandipropamid.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Late blight",
+        "prob": "9.64%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Bacterial spot",
+        "prob": "5.16%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Apple_leaf_2.png",
+    "true_idx": 3,
+    "true_label": "Apple___healthy",
+    "true_plant": "Apple",
+    "true_botanical": "Malus domestica",
+    "true_status": "healthy",
+    "v3_prediction_idx": 3,
+    "v3_predicted_label": "Apple___healthy",
+    "v3_predicted_plant": "Apple",
+    "v3_predicted_botanical": "Malus domestica",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "86.54%",
+    "v3_match": true,
+    "v2_prediction_idx": 3,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "94.20%",
+    "v2_match": true,
+    "nas_prediction_idx": 15,
+    "nas_conf": "63.63%",
+    "nas_match": false,
+    "symptoms": "Vibrant foliage, regular chlorophyll distribution, normal leaf architecture.",
+    "field_recommendation": "Maintain seasonal balanced NPK fertilization, drip irrigation, and regular pest scouting.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Black rot",
+        "prob": "12.68%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Powdery mildew",
+        "prob": "0.59%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Apple_rust_leaf_1.png",
+    "true_idx": 2,
+    "true_label": "Apple___Cedar_apple_rust",
+    "true_plant": "Apple",
+    "true_botanical": "Malus domestica",
+    "true_status": "Cedar apple rust",
+    "v3_prediction_idx": 27,
+    "v3_predicted_label": "Strawberry___Leaf_scorch",
+    "v3_predicted_plant": "Strawberry",
+    "v3_predicted_botanical": "Fragaria X ananassa",
+    "v3_predicted_status": "Leaf scorch",
+    "v3_conf": "73.14%",
+    "v3_match": false,
+    "v2_prediction_idx": 31,
+    "v2_predicted_status": "Late blight",
+    "v2_conf": "49.37%",
+    "v2_match": false,
+    "nas_prediction_idx": 15,
+    "nas_conf": "74.59%",
+    "nas_match": false,
+    "symptoms": "Numerous purplish blotches on leaves that enlarge and turn dark brown; leaves appear scorched.",
+    "field_recommendation": "Renovate strawberry beds; eliminate old infected foliage; apply captan or myclobutanil.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "15.89%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Haunglongbing (Citrus greening)",
+        "prob": "4.83%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Apple_rust_leaf_2.png",
+    "true_idx": 2,
+    "true_label": "Apple___Cedar_apple_rust",
+    "true_plant": "Apple",
+    "true_botanical": "Malus domestica",
+    "true_status": "Cedar apple rust",
+    "v3_prediction_idx": 12,
+    "v3_predicted_label": "Grape___Esca_(Black_Measles)",
+    "v3_predicted_plant": "Grape",
+    "v3_predicted_botanical": "Vitis vinifera",
+    "v3_predicted_status": "Esca (Black Measles)",
+    "v3_conf": "51.77%",
+    "v3_match": false,
+    "v2_prediction_idx": 12,
+    "v2_predicted_status": "Esca (Black Measles)",
+    "v2_conf": "92.61%",
+    "v2_match": false,
+    "nas_prediction_idx": 8,
+    "nas_conf": "71.95%",
+    "nas_match": false,
+    "symptoms": "Interveinal chlorosis and necrosis (tiger-stripe leaf pattern); dark specks on berries.",
+    "field_recommendation": "Protect pruning wounds with wound sealant; avoid severe vine water stress.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Bacterial spot",
+        "prob": "32.09%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Cercospora leaf spot Gray leaf spot",
+        "prob": "8.98%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Bell_pepper_leaf_1.png",
+    "true_idx": 19,
+    "true_label": "Pepper,_bell___healthy",
+    "true_plant": "Pepper, bell",
+    "true_botanical": "Capsicum annuum",
+    "true_status": "healthy",
+    "v3_prediction_idx": 19,
+    "v3_predicted_label": "Pepper,_bell___healthy",
+    "v3_predicted_plant": "Pepper, bell",
+    "v3_predicted_botanical": "Capsicum annuum",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "97.69%",
+    "v3_match": true,
+    "v2_prediction_idx": 19,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "100.00%",
+    "v2_match": true,
+    "nas_prediction_idx": 19,
+    "nas_conf": "74.83%",
+    "nas_match": true,
+    "symptoms": "Glossy green ovate leaves, firm stems, clear interveinal lamina.",
+    "field_recommendation": "Maintain consistent drip irrigation and calcium supplementation to prevent blossom end rot.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "1.57%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.73%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Bell_pepper_leaf_2.png",
+    "true_idx": 19,
+    "true_label": "Pepper,_bell___healthy",
+    "true_plant": "Pepper, bell",
+    "true_botanical": "Capsicum annuum",
+    "true_status": "healthy",
+    "v3_prediction_idx": 15,
+    "v3_predicted_label": "Orange___Haunglongbing_(Citrus_greening)",
+    "v3_predicted_plant": "Orange",
+    "v3_predicted_botanical": "Citrus X sinensis",
+    "v3_predicted_status": "Haunglongbing (Citrus greening)",
+    "v3_conf": "95.01%",
+    "v3_match": false,
+    "v2_prediction_idx": 8,
+    "v2_predicted_status": "Common rust",
+    "v2_conf": "99.90%",
+    "v2_match": false,
+    "nas_prediction_idx": 19,
+    "nas_conf": "44.52%",
+    "nas_match": true,
+    "symptoms": "Asymmetrical blotchy mottle on leaves, yellowing shoots, small bitter misshapen fruit.",
+    "field_recommendation": "Strict vector (Asian citrus psyllid) control, nutritional foliar sprays, quarantine infected trees.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Bacterial spot",
+        "prob": "3.61%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.70%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Bell_pepper_leaf_spot_1.png",
+    "true_idx": 18,
+    "true_label": "Pepper,_bell___Bacterial_spot",
+    "true_plant": "Pepper, bell",
+    "true_botanical": "Capsicum annuum",
+    "true_status": "Bacterial spot",
+    "v3_prediction_idx": 20,
+    "v3_predicted_label": "Potato___Early_blight",
+    "v3_predicted_plant": "Potato",
+    "v3_predicted_botanical": "Solanum tuberosum",
+    "v3_predicted_status": "Early blight",
+    "v3_conf": "87.29%",
+    "v3_match": false,
+    "v2_prediction_idx": 19,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "38.32%",
+    "v2_match": false,
+    "nas_prediction_idx": 10,
+    "nas_conf": "43.19%",
+    "nas_match": false,
+    "symptoms": "Brown circular spots with characteristic concentric rings (target-board pattern).",
+    "field_recommendation": "Maintain vine vigor; ensure adequate potassium levels; spray chlorothalonil or azoxystrobin.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Early blight",
+        "prob": "8.62%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Late blight",
+        "prob": "2.25%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Bell_pepper_leaf_spot_2.png",
+    "true_idx": 18,
+    "true_label": "Pepper,_bell___Bacterial_spot",
+    "true_plant": "Pepper, bell",
+    "true_botanical": "Capsicum annuum",
+    "true_status": "Bacterial spot",
+    "v3_prediction_idx": 22,
+    "v3_predicted_label": "Potato___Late_blight",
+    "v3_predicted_plant": "Potato",
+    "v3_predicted_botanical": "Solanum tuberosum",
+    "v3_predicted_status": "Late blight",
+    "v3_conf": "59.24%",
+    "v3_match": false,
+    "v2_prediction_idx": 29,
+    "v2_predicted_status": "Early blight",
+    "v2_conf": "73.87%",
+    "v2_match": false,
+    "nas_prediction_idx": 27,
+    "nas_conf": "51.75%",
+    "nas_match": false,
+    "symptoms": "Water-soaked dark lesions that rapidly expand; white moldy ring on leaf underside in moist air.",
+    "field_recommendation": "Urgent intervention: remove infected foliage immediately; apply systemic fungicides (metalaxyl).",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Early blight",
+        "prob": "14.67%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Early blight",
+        "prob": "11.86%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Blueberry_leaf_1.png",
+    "true_idx": 4,
+    "true_label": "Blueberry___healthy",
+    "true_plant": "Blueberry",
+    "true_botanical": "Vaccinium corymbosum",
+    "true_status": "healthy",
+    "v3_prediction_idx": 24,
+    "v3_predicted_label": "Soybean___healthy",
+    "v3_predicted_plant": "Soybean",
+    "v3_predicted_botanical": "Glycine max",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "99.84%",
+    "v3_match": false,
+    "v2_prediction_idx": 4,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "97.60%",
+    "v2_match": true,
+    "nas_prediction_idx": 19,
+    "nas_conf": "44.23%",
+    "nas_match": false,
+    "symptoms": "Uniform trifoliolate foliage, healthy nodulation, no rust or mosaic symptoms.",
+    "field_recommendation": "Monitor pod set and scout for soybean aphids and stink bugs.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.08%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Leaf scorch",
+        "prob": "0.05%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Blueberry_leaf_2.png",
+    "true_idx": 4,
+    "true_label": "Blueberry___healthy",
+    "true_plant": "Blueberry",
+    "true_botanical": "Vaccinium corymbosum",
+    "true_status": "healthy",
+    "v3_prediction_idx": 5,
+    "v3_predicted_label": "Cherry___healthy",
+    "v3_predicted_plant": "Cherry",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "76.85%",
+    "v3_match": false,
+    "v2_prediction_idx": 5,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "87.26%",
+    "v2_match": false,
+    "nas_prediction_idx": 5,
+    "nas_conf": "82.66%",
+    "nas_match": false,
+    "symptoms": "Uniform deep green leaves, robust petiole attachment, clean leaf surface.",
+    "field_recommendation": "Continue standard dormant spray schedule and regulated deficit irrigation.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Early blight",
+        "prob": "12.15%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "4.48%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Cherry_leaf_1.png",
+    "true_idx": 5,
+    "true_label": "Cherry___healthy",
+    "true_plant": "Cherry",
+    "true_botanical": "Plantae spp.",
+    "true_status": "healthy",
+    "v3_prediction_idx": 4,
+    "v3_predicted_label": "Blueberry___healthy",
+    "v3_predicted_plant": "Blueberry",
+    "v3_predicted_botanical": "Vaccinium corymbosum",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "99.54%",
+    "v3_match": false,
+    "v2_prediction_idx": 3,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "91.07%",
+    "v2_match": false,
+    "nas_prediction_idx": 17,
+    "nas_conf": "41.54%",
+    "nas_match": false,
+    "symptoms": "Glossy green leaves, healthy internodes, no necrotic lesions.",
+    "field_recommendation": "Preserve acidic soil pH (4.5\u20135.2), maintain organic pine needle mulch, monitor moisture.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.42%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.02%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Cherry_leaf_2.png",
+    "true_idx": 5,
+    "true_label": "Cherry___healthy",
+    "true_plant": "Cherry",
+    "true_botanical": "Plantae spp.",
+    "true_status": "healthy",
+    "v3_prediction_idx": 4,
+    "v3_predicted_label": "Blueberry___healthy",
+    "v3_predicted_plant": "Blueberry",
+    "v3_predicted_botanical": "Vaccinium corymbosum",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "82.70%",
+    "v3_match": false,
+    "v2_prediction_idx": 3,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "98.78%",
+    "v2_match": false,
+    "nas_prediction_idx": 5,
+    "nas_conf": "91.11%",
+    "nas_match": true,
+    "symptoms": "Glossy green leaves, healthy internodes, no necrotic lesions.",
+    "field_recommendation": "Preserve acidic soil pH (4.5\u20135.2), maintain organic pine needle mulch, monitor moisture.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "6.60%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "6.09%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Corn_Gray_leaf_spot_1.png",
+    "true_idx": 7,
+    "true_label": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+    "true_plant": "Corn",
+    "true_botanical": "Plantae spp.",
+    "true_status": "Cercospora leaf spot Gray leaf spot",
+    "v3_prediction_idx": 10,
+    "v3_predicted_label": "Corn___Northern_Leaf_Blight",
+    "v3_predicted_plant": "Corn",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "Northern Leaf Blight",
+    "v3_conf": "87.54%",
+    "v3_match": false,
+    "v2_prediction_idx": 9,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "87.72%",
+    "v2_match": false,
+    "nas_prediction_idx": 9,
+    "nas_conf": "99.33%",
+    "nas_match": false,
+    "symptoms": "Long, elliptical, grayish-green to tan cigar-shaped lesions on mid and upper leaves.",
+    "field_recommendation": "Rotate with soybeans; manage stubble residue; apply targeted foliar fungicides at tasseling.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Common rust",
+        "prob": "7.03%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Bacterial spot",
+        "prob": "4.34%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Corn_Gray_leaf_spot_2.png",
+    "true_idx": 7,
+    "true_label": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+    "true_plant": "Corn",
+    "true_botanical": "Plantae spp.",
+    "true_status": "Cercospora leaf spot Gray leaf spot",
+    "v3_prediction_idx": 10,
+    "v3_predicted_label": "Corn___Northern_Leaf_Blight",
+    "v3_predicted_plant": "Corn",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "Northern Leaf Blight",
+    "v3_conf": "100.00%",
+    "v3_match": false,
+    "v2_prediction_idx": 10,
+    "v2_predicted_status": "Northern Leaf Blight",
+    "v2_conf": "97.41%",
+    "v2_match": false,
+    "nas_prediction_idx": 10,
+    "nas_conf": "70.29%",
+    "nas_match": false,
+    "symptoms": "Long, elliptical, grayish-green to tan cigar-shaped lesions on mid and upper leaves.",
+    "field_recommendation": "Rotate with soybeans; manage stubble residue; apply targeted foliar fungicides at tasseling.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Bacterial spot",
+        "prob": "0.00%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Common rust",
+        "prob": "0.00%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Corn_leaf_blight_1.png",
+    "true_idx": 10,
+    "true_label": "Corn___Northern_Leaf_Blight",
+    "true_plant": "Corn",
+    "true_botanical": "Plantae spp.",
+    "true_status": "Northern Leaf Blight",
+    "v3_prediction_idx": 10,
+    "v3_predicted_label": "Corn___Northern_Leaf_Blight",
+    "v3_predicted_plant": "Corn",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "Northern Leaf Blight",
+    "v3_conf": "56.01%",
+    "v3_match": true,
+    "v2_prediction_idx": 10,
+    "v2_predicted_status": "Northern Leaf Blight",
+    "v2_conf": "49.36%",
+    "v2_match": true,
+    "nas_prediction_idx": 9,
+    "nas_conf": "92.09%",
+    "nas_match": false,
+    "symptoms": "Long, elliptical, grayish-green to tan cigar-shaped lesions on mid and upper leaves.",
+    "field_recommendation": "Rotate with soybeans; manage stubble residue; apply targeted foliar fungicides at tasseling.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Common rust",
+        "prob": "32.24%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "5.72%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Corn_leaf_blight_2.png",
+    "true_idx": 10,
+    "true_label": "Corn___Northern_Leaf_Blight",
+    "true_plant": "Corn",
+    "true_botanical": "Plantae spp.",
+    "true_status": "Northern Leaf Blight",
+    "v3_prediction_idx": 7,
+    "v3_predicted_label": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+    "v3_predicted_plant": "Corn",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "Cercospora leaf spot Gray leaf spot",
+    "v3_conf": "83.58%",
+    "v3_match": false,
+    "v2_prediction_idx": 7,
+    "v2_predicted_status": "Cercospora leaf spot Gray leaf spot",
+    "v2_conf": "99.73%",
+    "v2_match": false,
+    "nas_prediction_idx": 8,
+    "nas_conf": "84.62%",
+    "nas_match": false,
+    "symptoms": "Rectangular, brown to gray lesions delimited by leaf veins; blighting in high humidity.",
+    "field_recommendation": "Implement crop rotation with non-host species; select resistant hybrids; apply triazoles/strobilurins.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Common rust",
+        "prob": "15.41%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Northern Leaf Blight",
+        "prob": "0.49%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Corn_rust_leaf_1.png",
+    "true_idx": 8,
+    "true_label": "Corn___Common_rust",
+    "true_plant": "Corn",
+    "true_botanical": "Plantae spp.",
+    "true_status": "Common rust",
+    "v3_prediction_idx": 7,
+    "v3_predicted_label": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+    "v3_predicted_plant": "Corn",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "Cercospora leaf spot Gray leaf spot",
+    "v3_conf": "83.45%",
+    "v3_match": false,
+    "v2_prediction_idx": 7,
+    "v2_predicted_status": "Cercospora leaf spot Gray leaf spot",
+    "v2_conf": "70.25%",
+    "v2_match": false,
+    "nas_prediction_idx": 10,
+    "nas_conf": "74.98%",
+    "nas_match": false,
+    "symptoms": "Rectangular, brown to gray lesions delimited by leaf veins; blighting in high humidity.",
+    "field_recommendation": "Implement crop rotation with non-host species; select resistant hybrids; apply triazoles/strobilurins.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Northern Leaf Blight",
+        "prob": "13.35%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Common rust",
+        "prob": "3.05%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Corn_rust_leaf_2.png",
+    "true_idx": 8,
+    "true_label": "Corn___Common_rust",
+    "true_plant": "Corn",
+    "true_botanical": "Plantae spp.",
+    "true_status": "Common rust",
+    "v3_prediction_idx": 10,
+    "v3_predicted_label": "Corn___Northern_Leaf_Blight",
+    "v3_predicted_plant": "Corn",
+    "v3_predicted_botanical": "Plantae spp.",
+    "v3_predicted_status": "Northern Leaf Blight",
+    "v3_conf": "81.80%",
+    "v3_match": false,
+    "v2_prediction_idx": 8,
+    "v2_predicted_status": "Common rust",
+    "v2_conf": "94.72%",
+    "v2_match": true,
+    "nas_prediction_idx": 10,
+    "nas_conf": "98.44%",
+    "nas_match": false,
+    "symptoms": "Long, elliptical, grayish-green to tan cigar-shaped lesions on mid and upper leaves.",
+    "field_recommendation": "Rotate with soybeans; manage stubble residue; apply targeted foliar fungicides at tasseling.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Cercospora leaf spot Gray leaf spot",
+        "prob": "15.55%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Haunglongbing (Citrus greening)",
+        "prob": "0.87%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Peach_leaf_1.png",
+    "true_idx": 17,
+    "true_label": "Peach___healthy",
+    "true_plant": "Peach",
+    "true_botanical": "Prunus persica",
+    "true_status": "healthy",
+    "v3_prediction_idx": 3,
+    "v3_predicted_label": "Apple___healthy",
+    "v3_predicted_plant": "Apple",
+    "v3_predicted_botanical": "Malus domestica",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "41.12%",
+    "v3_match": false,
+    "v2_prediction_idx": 3,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "45.40%",
+    "v2_match": false,
+    "nas_prediction_idx": 5,
+    "nas_conf": "98.90%",
+    "nas_match": false,
+    "symptoms": "Vibrant foliage, regular chlorophyll distribution, normal leaf architecture.",
+    "field_recommendation": "Maintain seasonal balanced NPK fertilization, drip irrigation, and regular pest scouting.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "10.49%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Apple scab",
+        "prob": "9.90%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Peach_leaf_2.png",
+    "true_idx": 17,
+    "true_label": "Peach___healthy",
+    "true_plant": "Peach",
+    "true_botanical": "Prunus persica",
+    "true_status": "healthy",
+    "v3_prediction_idx": 4,
+    "v3_predicted_label": "Blueberry___healthy",
+    "v3_predicted_plant": "Blueberry",
+    "v3_predicted_botanical": "Vaccinium corymbosum",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "99.96%",
+    "v3_match": false,
+    "v2_prediction_idx": 17,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "92.60%",
+    "v2_match": true,
+    "nas_prediction_idx": 4,
+    "nas_conf": "59.79%",
+    "nas_match": false,
+    "symptoms": "Glossy green leaves, healthy internodes, no necrotic lesions.",
+    "field_recommendation": "Preserve acidic soil pH (4.5\u20135.2), maintain organic pine needle mulch, monitor moisture.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "0.02%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Bacterial spot",
+        "prob": "0.01%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Potato_leaf_early_blight_1.png",
+    "true_idx": 20,
+    "true_label": "Potato___Early_blight",
+    "true_plant": "Potato",
+    "true_botanical": "Solanum tuberosum",
+    "true_status": "Early blight",
+    "v3_prediction_idx": 31,
+    "v3_predicted_label": "Tomato___Late_blight",
+    "v3_predicted_plant": "Tomato",
+    "v3_predicted_botanical": "Solanum lycopersicum",
+    "v3_predicted_status": "Late blight",
+    "v3_conf": "99.63%",
+    "v3_match": false,
+    "v2_prediction_idx": 31,
+    "v2_predicted_status": "Late blight",
+    "v2_conf": "94.30%",
+    "v2_match": false,
+    "nas_prediction_idx": 29,
+    "nas_conf": "39.01%",
+    "nas_match": false,
+    "symptoms": "Large water-soaked greenish-brown lesions; white fluffy spore growth under high humidity.",
+    "field_recommendation": "Remove and destroy blighted plants promptly; protect nearby plants with mandipropamid.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Leaf scorch",
+        "prob": "0.15%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Late blight",
+        "prob": "0.11%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Potato_leaf_early_blight_2.png",
+    "true_idx": 20,
+    "true_label": "Potato___Early_blight",
+    "true_plant": "Potato",
+    "true_botanical": "Solanum tuberosum",
+    "true_status": "Early blight",
+    "v3_prediction_idx": 22,
+    "v3_predicted_label": "Potato___Late_blight",
+    "v3_predicted_plant": "Potato",
+    "v3_predicted_botanical": "Solanum tuberosum",
+    "v3_predicted_status": "Late blight",
+    "v3_conf": "98.41%",
+    "v3_match": false,
+    "v2_prediction_idx": 20,
+    "v2_predicted_status": "Early blight",
+    "v2_conf": "56.03%",
+    "v2_match": true,
+    "nas_prediction_idx": 31,
+    "nas_conf": "63.52%",
+    "nas_match": false,
+    "symptoms": "Water-soaked dark lesions that rapidly expand; white moldy ring on leaf underside in moist air.",
+    "field_recommendation": "Urgent intervention: remove infected foliage immediately; apply systemic fungicides (metalaxyl).",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Early blight",
+        "prob": "1.46%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Late blight",
+        "prob": "0.10%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Potato_leaf_late_blight_1.png",
+    "true_idx": 22,
+    "true_label": "Potato___Late_blight",
+    "true_plant": "Potato",
+    "true_botanical": "Solanum tuberosum",
+    "true_status": "Late blight",
+    "v3_prediction_idx": 20,
+    "v3_predicted_label": "Potato___Early_blight",
+    "v3_predicted_plant": "Potato",
+    "v3_predicted_botanical": "Solanum tuberosum",
+    "v3_predicted_status": "Early blight",
+    "v3_conf": "80.52%",
+    "v3_match": false,
+    "v2_prediction_idx": 22,
+    "v2_predicted_status": "Late blight",
+    "v2_conf": "99.99%",
+    "v2_match": true,
+    "nas_prediction_idx": 20,
+    "nas_conf": "60.56%",
+    "nas_match": false,
+    "symptoms": "Brown circular spots with characteristic concentric rings (target-board pattern).",
+    "field_recommendation": "Maintain vine vigor; ensure adequate potassium levels; spray chlorothalonil or azoxystrobin.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Late blight",
+        "prob": "14.05%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Leaf blight (Isariopsis Leaf Spot)",
+        "prob": "4.11%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Potato_leaf_late_blight_2.png",
+    "true_idx": 22,
+    "true_label": "Potato___Late_blight",
+    "true_plant": "Potato",
+    "true_botanical": "Solanum tuberosum",
+    "true_status": "Late blight",
+    "v3_prediction_idx": 31,
+    "v3_predicted_label": "Tomato___Late_blight",
+    "v3_predicted_plant": "Tomato",
+    "v3_predicted_botanical": "Solanum lycopersicum",
+    "v3_predicted_status": "Late blight",
+    "v3_conf": "99.39%",
+    "v3_match": false,
+    "v2_prediction_idx": 31,
+    "v2_predicted_status": "Late blight",
+    "v2_conf": "99.96%",
+    "v2_match": false,
+    "nas_prediction_idx": 31,
+    "nas_conf": "99.13%",
+    "nas_match": false,
+    "symptoms": "Large water-soaked greenish-brown lesions; white fluffy spore growth under high humidity.",
+    "field_recommendation": "Remove and destroy blighted plants promptly; protect nearby plants with mandipropamid.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Septoria leaf spot",
+        "prob": "0.52%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.03%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Raspberry_leaf_1.png",
+    "true_idx": 23,
+    "true_label": "Raspberry___healthy",
+    "true_plant": "Raspberry",
+    "true_botanical": "Rubus idaeus",
+    "true_status": "healthy",
+    "v3_prediction_idx": 23,
+    "v3_predicted_label": "Raspberry___healthy",
+    "v3_predicted_plant": "Raspberry",
+    "v3_predicted_botanical": "Rubus idaeus",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "99.93%",
+    "v3_match": true,
+    "v2_prediction_idx": 23,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "94.32%",
+    "v2_match": true,
+    "nas_prediction_idx": 23,
+    "nas_conf": "99.98%",
+    "nas_match": true,
+    "symptoms": "Serrate trifoliate leaves, healthy canes, no anthracnose or rust pustules.",
+    "field_recommendation": "Trellis canes for airflow, prune spent floricanes after harvest.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Tomato Yellow Leaf Curl Virus",
+        "prob": "0.02%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.02%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Raspberry_leaf_2.png",
+    "true_idx": 23,
+    "true_label": "Raspberry___healthy",
+    "true_plant": "Raspberry",
+    "true_botanical": "Rubus idaeus",
+    "true_status": "healthy",
+    "v3_prediction_idx": 23,
+    "v3_predicted_label": "Raspberry___healthy",
+    "v3_predicted_plant": "Raspberry",
+    "v3_predicted_botanical": "Rubus idaeus",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "97.51%",
+    "v3_match": true,
+    "v2_prediction_idx": 23,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "90.39%",
+    "v2_match": true,
+    "nas_prediction_idx": 23,
+    "nas_conf": "83.91%",
+    "nas_match": true,
+    "symptoms": "Serrate trifoliate leaves, healthy canes, no anthracnose or rust pustules.",
+    "field_recommendation": "Trellis canes for airflow, prune spent floricanes after harvest.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Tomato Yellow Leaf Curl Virus",
+        "prob": "1.37%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Black rot",
+        "prob": "0.45%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Soyabean_leaf_1.png",
+    "true_idx": 24,
+    "true_label": "Soybean___healthy",
+    "true_plant": "Soybean",
+    "true_botanical": "Glycine max",
+    "true_status": "healthy",
+    "v3_prediction_idx": 14,
+    "v3_predicted_label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "v3_predicted_plant": "Grape",
+    "v3_predicted_botanical": "Vitis vinifera",
+    "v3_predicted_status": "Leaf blight (Isariopsis Leaf Spot)",
+    "v3_conf": "64.31%",
+    "v3_match": false,
+    "v2_prediction_idx": 24,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "58.36%",
+    "v2_match": true,
+    "nas_prediction_idx": 24,
+    "nas_conf": "94.88%",
+    "nas_match": true,
+    "symptoms": "Irregular dark brown patches on mature leaves leading to premature leaf drop.",
+    "field_recommendation": "Ensure open canopy ventilation through shoot positioning and apply copper sprays.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "healthy",
+        "prob": "23.57%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "Leaf scorch",
+        "prob": "5.86%"
+      }
+    ]
+  },
+  {
+    "filename": "plantdoc_Soyabean_leaf_2.png",
+    "true_idx": 24,
+    "true_label": "Soybean___healthy",
+    "true_plant": "Soybean",
+    "true_botanical": "Glycine max",
+    "true_status": "healthy",
+    "v3_prediction_idx": 24,
+    "v3_predicted_label": "Soybean___healthy",
+    "v3_predicted_plant": "Soybean",
+    "v3_predicted_botanical": "Glycine max",
+    "v3_predicted_status": "healthy",
+    "v3_conf": "99.69%",
+    "v3_match": true,
+    "v2_prediction_idx": 24,
+    "v2_predicted_status": "healthy",
+    "v2_conf": "98.09%",
+    "v2_match": true,
+    "nas_prediction_idx": 4,
+    "nas_conf": "75.87%",
+    "nas_match": false,
+    "symptoms": "Uniform trifoliolate foliage, healthy nodulation, no rust or mosaic symptoms.",
+    "field_recommendation": "Monitor pod set and scout for soybean aphids and stink bugs.",
+    "differentials": [
+      {
+        "rank": 2,
+        "disease_status": "Leaf blight (Isariopsis Leaf Spot)",
+        "prob": "0.19%"
+      },
+      {
+        "rank": 3,
+        "disease_status": "healthy",
+        "prob": "0.05%"
+      }
+    ]
+  }
+]
